@@ -1,3 +1,5 @@
+# Vibecoding Build (8 GB Blackwell GPU)
+
 # 1. HARDWARE
 - **Processor:** Intel(R) Core(TM) Ultra 9 285HX (2.80 GHz)
 - **Installed RAM:** 64.0 GB (63.4 GB usable)
@@ -213,7 +215,7 @@ Execute the approved BUILD CONTRACT below in ONE SHOT as a single self-contained
 
 ```
 
-## Slice 1: Skeleton + State (/ibuild1)
+### Slice 1: Skeleton + State (/ibuild1)
 ```
 Execute **Slice 1 (Skeleton + State)** of the approved BUILD CONTRACT below.
 
@@ -230,7 +232,7 @@ Execute **Slice 1 (Skeleton + State)** of the approved BUILD CONTRACT below.
 
 ```
 
-## Slice 2: Core Loop (/ibuild2)
+### Slice 2: Core Loop (/ibuild2)
 ```
 Execute **Slice 2 (Core Loop)** of the approved BUILD CONTRACT above, building directly on your Slice 1 code.
 
@@ -242,7 +244,7 @@ Execute **Slice 2 (Core Loop)** of the approved BUILD CONTRACT above, building d
 5. After the closing ``` fence, list each Slice 2 `F#` with a 1-line verification step, then `NEXT: Test core loop, then run /ibuild3.`
 ```
 
-## Slice 3: Remaining Features + Polish (/ibuild3)
+### Slice 3: Remaining Features + Polish (/ibuild3)
 ```
 Execute **Slice 3 (Remaining + Polish)** of the approved BUILD CONTRACT below, building directly on your Slice 2 code.
 
@@ -260,7 +262,7 @@ Execute **Slice 3 (Remaining + Polish)** of the approved BUILD CONTRACT below, b
 
 ```
 
-## Targeted Bugfix or Visual Refinement (/ifix)
+### Targeted Bugfix or Visual Refinement (/ifix)
 ```
 Fix ONLY the issue(s) described below in the latest `.html` file above.
 
